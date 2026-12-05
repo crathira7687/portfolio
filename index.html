@@ -344,6 +344,64 @@
 
   ::selection{background:var(--coral); color:var(--white);}
   :focus-visible{outline:3px solid var(--yellow); outline-offset:2px;}
+  
+
+:root{
+  --paper:#0E0A1F;
+  --paper-dim:#1C1636;
+  --slate:#B3A9CE;
+  --line:#2E2652;
+  --violet:#8B5CF6;
+  --violet-deep:#C4B5FD;
+  --edge:#4A3F7A;
+  --card:#171230;
+  --text:#F1ECFF;
+}
+
+body{color:var(--text);}
+
+/* nav + dividers */
+header{background:rgba(14,10,31,0.88); border-bottom-color:var(--edge);}
+.brand{color:var(--text);}
+section + section{border-top-color:var(--edge);}
+.node{border-color:var(--paper);}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#0B0720 0%,#2A0F6B 55%,#4B1DA8 100%);
+  border-bottom-color:var(--edge);
+}
+.photo-frame{border-color:var(--edge); background:var(--paper);}
+.ficon{border-color:var(--edge);}
+
+/* buttons */
+.btn{border-color:var(--edge);}
+.btn-solid{color:#180B33; border-color:var(--yellow);}
+.btn-solid:hover{color:#fff; border-color:var(--coral);}
+section:not(.hero) .btn-outline{border-color:var(--edge); color:var(--text);}
+section:not(.hero) .btn-outline:hover{background:var(--teal); color:var(--paper); border-color:var(--teal);}
+
+/* chips + cards */
+.chip{border-color:var(--edge); color:#180B33;}
+.infobox,
+.pcard,
+.contact-form{background:var(--card); border-color:var(--edge);}
+.infobox dd{color:var(--text);}
+.pcard p{color:var(--slate);}
+.ptech span{background:#241C45; color:#E6DEFF;}
+.ach-list li::before{-webkit-text-stroke:0;}
+
+/* skills */
+.skillcat li .bar{background:#241C45;}
+
+/* contact form */
+.field input,
+.field textarea{background:var(--paper); border-color:var(--line); color:var(--text);}
+.field input::placeholder,
+.field textarea::placeholder{color:#7D739E;}
+
+/* footer */
+footer{background:#07050F; color:var(--slate);}
 </style>
 </head>
 <body>
