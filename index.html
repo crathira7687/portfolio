@@ -346,62 +346,89 @@
   :focus-visible{outline:3px solid var(--yellow); outline-offset:2px;}
   
 
+
 :root{
-  --paper:#0E0A1F;
-  --paper-dim:#1C1636;
-  --slate:#B3A9CE;
-  --line:#2E2652;
-  --violet:#8B5CF6;
-  --violet-deep:#C4B5FD;
-  --edge:#4A3F7A;
-  --card:#171230;
-  --text:#F1ECFF;
+  --ink:#000000;
+  --paper:#FFFFFF;
+  --paper-dim:#F2F2F2;
+  --slate:#555555;
+  --line:#E0E0E0;
+  --violet:#222222;
+  --violet-deep:#000000;
+  --coral:#111111;
+  --yellow:#BDBDBD;
+  --teal:#6B6B6B;
 }
 
-body{color:var(--text);}
+/* nav */
+header{background:rgba(255,255,255,0.9);}
 
-/* nav + dividers */
-header{background:rgba(14,10,31,0.88); border-bottom-color:var(--edge);}
-.brand{color:var(--text);}
-section + section{border-top-color:var(--edge);}
-.node{border-color:var(--paper);}
+/* side route line */
+.route{background:linear-gradient(to bottom,#000,#888);}
+
+/* section labels */
+.eyebrow{color:#000 !important;}
+.eyebrow .stop{background:#000 !important;}
 
 /* hero */
-.hero{
-  background:linear-gradient(160deg,#0B0720 0%,#2A0F6B 55%,#4B1DA8 100%);
-  border-bottom-color:var(--edge);
+.hero{background:linear-gradient(160deg,#000000 0%,#1A1A1A 55%,#333333 100%);}
+.hero-grid{
+  background-image:
+    linear-gradient(rgba(255,255,255,0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.07) 1px, transparent 1px);
+  background-size:44px 44px, 44px 44px;
 }
-.photo-frame{border-color:var(--edge); background:var(--paper);}
-.ficon{border-color:var(--edge);}
+.kicker{color:#BDBDBD;}
+.kicker span{color:#fff;}
+h1.title em{background:none; color:#fff; -webkit-background-clip:border-box; background-clip:border-box; text-decoration:underline; text-underline-offset:8px;}
+.lede{color:#D4D4D4;}
+.hstat .num{color:#fff;}
+.hstat .lbl{color:#BDBDBD;}
+.photo-frame{box-shadow:12px 12px 0 #fff, -8px -8px 0 rgba(255,255,255,0.25); border-color:#fff; filter:grayscale(1);}
+.hero-photo::before{background:#fff; opacity:0.85;}
+.hero-photo::after{background:#777; opacity:0.9;}
 
 /* buttons */
-.btn{border-color:var(--edge);}
-.btn-solid{color:#180B33; border-color:var(--yellow);}
-.btn-solid:hover{color:#fff; border-color:var(--coral);}
-section:not(.hero) .btn-outline{border-color:var(--edge); color:var(--text);}
-section:not(.hero) .btn-outline:hover{background:var(--teal); color:var(--paper); border-color:var(--teal);}
+.btn-solid{background:#000; color:#fff; border-color:#000;}
+.btn-solid:hover{background:#fff; color:#000; border-color:#000;}
+.hero .btn-solid{background:#fff; color:#000; border-color:#fff;}
+.hero .btn-solid:hover{background:transparent; color:#fff; border-color:#fff;}
+.btn-outline:hover{background:rgba(255,255,255,0.12); border-color:#fff;}
+section:not(.hero) .btn-outline:hover{background:#000; color:#fff; border-color:#000;}
+
+/* floating icons */
+.ficon{box-shadow:4px 4px 0 rgba(255,255,255,0.18); border-color:#fff;}
 
 /* chips + cards */
-.chip{border-color:var(--edge); color:#180B33;}
-.infobox,
+.chip{background:#fff; color:#000;}
+.chip:nth-of-type(2){background:#000; color:#fff;}
+.infobox{box-shadow:6px 6px 0 #000;}
 .pcard,
-.contact-form{background:var(--card); border-color:var(--edge);}
-.infobox dd{color:var(--text);}
-.pcard p{color:var(--slate);}
-.ptech span{background:#241C45; color:#E6DEFF;}
-.ach-list li::before{-webkit-text-stroke:0;}
+.pcard:nth-of-type(2){box-shadow:7px 7px 0 #000;}
+.pcard:hover{box-shadow:10px 10px 0 #000;}
+.pcard .ptag{color:#000;}
+.pcard:nth-of-type(2) .ptag{color:#555;}
+.contact-form{box-shadow:8px 8px 0 #000;}
 
 /* skills */
-.skillcat li .bar{background:#241C45;}
+.skillcat h3{color:#000 !important;}
+.skillcat .bar::after{background:#000 !important;}
 
-/* contact form */
-.field input,
-.field textarea{background:var(--paper); border-color:var(--line); color:var(--text);}
-.field input::placeholder,
-.field textarea::placeholder{color:#7D739E;}
+/* lists + tags */
+.ach-list li::before{color:#000; -webkit-text-stroke:0;}
+.edu-item .yr{background:#000; color:#fff;}
 
-/* footer */
-footer{background:#07050F; color:var(--slate);}
+/* form */
+.field input:focus,
+.field textarea:focus{border-color:#000; box-shadow:0 0 0 3px rgba(0,0,0,0.12);}
+.form-status.success{color:#000;}
+.form-status.error{color:#555;}
+
+/* misc */
+::selection{background:#000; color:#fff;}
+:focus-visible{outline-color:#777;}
+footer{background:#000; color:#BDBDBD;}
+
 </style>
 </head>
 <body>
